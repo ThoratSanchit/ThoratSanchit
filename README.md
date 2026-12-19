@@ -1,27 +1,88 @@
-# 👋 Hi, I’m Sanchit Thorat (ThoratSanchit)
+# 👋 Hi, I'm Sanchit Thorat
 
-## 👨‍💻 About Me
-I am a passionate **Web Developer** with a focus on **backend technologies** like **Java**, **Node.js**, and **React**. My journey in software development has been driven by my curiosity for building scalable, high-performance web applications. Currently, I'm expanding my expertise into **Spring Boot** for building enterprise-level applications.
+### 💻 Backend Developer | Software Engineer | Building Scalable Applications
 
-## 🔧 Technologies & Skills
-- **Languages**: Java, JavaScript, TypeScript, SQL
-- **Backend**: Node.js, Express.js, Spring Boot, RESTful APIs
-- **Frontend**: React.js, HTML5, CSS3, Bootstrap
-- **Databases**: MySQL, PostgreSQL, MongoDB
-- **Tools & Platforms**: Docker, Kubernetes, Git, Jenkins, AWS
-- **Testing**: Postman, JUnit, Jest
-- **Other**: JWT Authentication, WebSockets, Microservices, RabbitMQ
+I'm a Software Engineer passionate about designing and developing scalable, reliable, and high-performance backend systems.
 
-## 🌱 Currently Learning
-I’m currently diving deeper into **Spring Boot** and **Microservices architecture**, focusing on cloud-native development and containerization tools like **Docker** and **Kubernetes**.
+I have professional experience working with **Node.js, TypeScript, Fastify, REST APIs, MySQL, and Elasticsearch/OpenSearch**, contributing to enterprise-level applications and backend services.
 
-## 🚀 I’m looking to collaborate on
-I’m open to collaborating on **web development** projects, especially ones that involve backend challenges or full-stack development. If you're working on projects that involve **Java**, **Node.js**, **Spring Boot**, or **React**, I’d love to connect and contribute.
+I enjoy solving complex backend problems, optimizing database queries, designing APIs, and exploring modern technologies to build better software.
 
-## 📫 How to reach me
-- Email: [sanchitcode77@gmail.com](mailto:sanchitcode77@gmail.com)
-- LinkedIn: [linkedin.com/in/sanchit-thorat-0169a4237](linkedin.com/in/sanchit-thorat-0169a4237)
+Currently, I'm strengthening my expertise in **Java, Spring Boot, Microservices, and AI-powered application development**.
 
 ---
 
-✨ **Let's build something great together!** ✨
+### 🛠️ Tech Stack & Skills
+
+**Languages**
+- JavaScript, TypeScript, Java, SQL
+
+**Backend Development**
+- Node.js, Fastify, Express.js
+- RESTful API Development
+- Microservices Architecture
+- Authentication & Authorization (JWT)
+
+**Databases & Search**
+- MySQL, PostgreSQL, MongoDB
+- Elasticsearch, OpenSearch
+- Redis
+
+**Tools & Technologies**
+- Git, GitHub, Bitbucket
+- Docker, Jenkins
+- Postman
+- Kafka, BullMQ
+
+**Frontend**
+- React.js, HTML5, CSS3
+
+**AI Development Tools**
+- Cursor, Claude Code, Google Antigravity, ChatGPT
+
+---
+
+### 💼 Professional Experience
+
+- Working on enterprise-level Vendor Management System (VMS) applications.
+- Developing and maintaining scalable backend services and REST APIs.
+- Contributing to Timesheet and Global Search modules.
+- Implementing Elasticsearch/OpenSearch-based search functionality.
+- Working with relational databases, query optimization, and backend integrations.
+- Troubleshooting production issues and improving application performance.
+
+---
+
+### 🌱 Currently Exploring
+
+- Java & Spring Boot
+- Advanced Microservices Architecture
+- System Design & Backend Scalability
+- AI-powered Applications and Agentic AI
+- Cloud-native Application Development
+
+---
+
+### 🤝 Let's Collaborate
+
+I'm interested in collaborating on projects involving:
+
+- Backend Engineering
+- Node.js & TypeScript
+- Java & Spring Boot
+- Microservices & Distributed Systems
+- AI-powered Software Applications
+
+Always excited to learn, build, and solve interesting engineering challenges.
+
+---
+
+### 📫 Connect With Me
+
+- 📧 Email: sanchitcode77@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/sanchit-thorat-0169a4237/
+- 🐙 GitHub: https://github.com/ThoratSanchit
+
+---
+
+⭐ **Building today. Learning every day. Engineering for tomorrow.**
